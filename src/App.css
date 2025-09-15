@@ -1,0 +1,74 @@
+.head{
+  text-align: center;
+}
+.app{
+  color: blue;
+}
+.signin{
+  border: 2px solid white;  /* Box border */
+  padding: 20px;           /* Space inside box */
+  max-width: 400px;        /* Box width */
+  margin: 20px auto;
+  background-color: aliceblue;
+  box-sizing: border-box;
+  width: 100%;
+}
+.welcome{
+  text-align: center;
+}
+.back{
+  color: blue;
+}
+.input{
+  padding: 10px;
+  width: 90%;
+}
+.btn{
+  font-size: medium;
+  padding: 10px;
+  width: 90%;
+  background-color: blue;
+  border: none;
+}
+
+.signup{
+  border: 2px solid white;  /* Box border */
+  padding: 20px;           /* Space inside box */
+  max-width: 400px;        /* Box width */
+  margin: 20px auto;
+  background-color: aliceblue;
+  box-sizing: border-box;
+  width: 100%;
+}
+.account{
+  color: blue;
+}
+.error{
+  color: red;
+}
+.detail{
+  text-align: center;
+}
+.wel{
+  color: blue;
+}
+.user{
+  text-align: left;
+  border: 2px solid white;  /* Box border */
+  padding: 20px;           /* Space inside box */
+  max-width: 400px;        /* Box width */
+  margin: 20px auto;
+  background-color: aliceblue;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.users{
+  padding: 10px;
+  background-color:white;
+  width: 90%;
+}
+.active {
+  color: green;
+}
+
